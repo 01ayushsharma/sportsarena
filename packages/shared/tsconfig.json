@@ -1,0 +1,8 @@
+{
+  "extends": "@arena/config/tsconfig/base.json",
+  "compilerOptions": {
+    // Web Crypto + TextEncoder (available in Node, browsers, React Native and Deno).
+    "lib": ["ES2022", "DOM"]
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,7 @@
+{
+  "extends": "@arena/config/tsconfig/base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src"]
+}

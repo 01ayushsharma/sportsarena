@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-labelledby="title">
+  <title id="title">Sports Arena</title>
+  <!-- Starter logo. Clear space = 4x court-line thickness (32 at this size). Outline the text in the final design. -->
+  <g transform="translate(32 32) scale(0.5)">
+    <rect width="512" height="512" rx="112" fill="#0B1F3A"/>
+    <g fill="none" stroke="#B6F23A" stroke-width="16" stroke-linecap="square">
+      <rect x="166" y="88" width="180" height="336"/>
+      <line x1="134" y1="256" x2="378" y2="256"/>
+      <line x1="166" y1="204" x2="346" y2="204"/>
+      <line x1="166" y1="308" x2="346" y2="308"/>
+      <line x1="256" y1="88" x2="256" y2="204"/>
+      <line x1="256" y1="308" x2="256" y2="424"/>
+    </g>
+  </g>
+  <g fill="#0B1F3A" font-family="Montserrat, 'Montserrat Variable', Arial, sans-serif" font-weight="800" font-size="104" letter-spacing="2">
+    <text x="328" y="150">SPORTS</text>
+    <text x="328" y="262">ARENA</text>
+  </g>
+</svg>

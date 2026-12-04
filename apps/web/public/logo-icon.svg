@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Sports Arena</title>
+  <!-- Starter mark: top-down badminton court. Line thickness 16; clear space around the mark = 64 (4x). -->
+  <rect width="512" height="512" rx="112" fill="#0B1F3A"/>
+  <g fill="none" stroke="#B6F23A" stroke-width="16" stroke-linecap="square">
+    <rect x="166" y="88" width="180" height="336"/>
+    <line x1="134" y1="256" x2="378" y2="256"/>
+    <line x1="166" y1="204" x2="346" y2="204"/>
+    <line x1="166" y1="308" x2="346" y2="308"/>
+    <line x1="256" y1="88" x2="256" y2="204"/>
+    <line x1="256" y1="308" x2="256" y2="424"/>
+  </g>
+</svg>

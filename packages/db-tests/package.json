@@ -1,0 +1,21 @@
+{
+  "name": "@arena/db-tests",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@arena/config": "workspace:^",
+    "@electric-sql/pglite": "^0.5.11",
+    "@types/node": "^22",
+    "@types/pg": "^8.23.1",
+    "eslint": "^10.13.0",
+    "pg": "^8.23.1",
+    "typescript": "~6.0.3",
+    "vitest": "^5.0.5"
+  }
+}
